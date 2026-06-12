@@ -1,4 +1,7 @@
-# Personal Finance API - UTS Web Advanced Development
+# Personal Finance API
+
+Ujian Tengah Semester (UTS)
+Web Advanced Development · Personal Finance API
 
 REST API untuk aplikasi personal finance sederhana. Pengguna bisa punya beberapa wallet (dompet/rekening), dan tiap wallet bisa memiliki banyak transaksi.
 
